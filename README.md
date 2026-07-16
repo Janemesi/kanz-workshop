@@ -57,3 +57,20 @@ location discovery and user authentication.
 - 🔄 *In progress:* integration with an external service provider (also built on Replit)
 
 ## Project Structure
+
+- `artifacts/api-server/` — Express backend (auth, API routes)
+- `artifacts/kanz-bakery/` — React frontend (main app)
+- `artifacts/mockup-sandbox/` — experimental/prototype work
+- `lib/api-client-react/` — shared frontend API client
+- `lib/api-spec/` — API specification
+- `lib/api-zod/` — shared Zod schemas
+- `lib/db/` — database layer (Drizzle)
+- `lib/replit-auth-web/` — Replit auth integration package
+- `scripts/` — build/setup scripts (includes a post-merge hook)
+- `attached_assets/generated_images/` — product photography used across the site
+
+## Running locally
+1. Clone the repo
+2. `pnpm install`
+3. Set required environment variables (see Replit Secrets for reference — do not commit real values)
+4. `pnpm run build && pnpm run start` (backend) — see individual `package.json` scripts in `artifacts/api-server` and `artifacts/kanz-bakery` for dev workflows
