@@ -1,0 +1,206 @@
+{
+  "nav": {
+    "home": "Nyumbani",
+    "about": "Kuhusu",
+    "menu": "Menyu",
+    "findUs": "Tupate",
+    "login": "Ingia",
+    "logout": "Toka",
+    "orderNow": "Agiza Sasa"
+  },
+  "hero": {
+    "title1": "Imepikwa Safi,",
+    "title2": "Kwa Upendo",
+    "description": "Mikate ya kisanii, maandazi yaliyotengenezwa kwa mikono, na keki za sherehe zilizoundwa kwa viungo bora zaidi. Kila asubuhi inaleta joto jipya na ladha tele.",
+    "browseMenu": "Angalia Menyu",
+    "placeOrder": "Weka Agizo",
+    "yearsOfExcellence": "Miaka ya Ubora",
+    "imageAlt": "Mkate mpya wa kisanii"
+  },
+  "stats": {
+    "menuItems": "Bidhaa za Menyu",
+    "categories": "Aina",
+    "averageRating": "Ukadiriaji wa Wastani",
+    "happyReviews": "Maoni ya Furaha"
+  },
+  "featured": {
+    "title": "Vipendwa vya Wateja",
+    "subtitle": "Bidhaa zetu zinazopendwa zaidi, zinazotengenezwa kila siku kwa shauku na viungo bora",
+    "noItems": "Hakuna bidhaa maarufu kwa sasa.",
+    "viewFullMenu": "Tazama Menyu Yote"
+  },
+  "whyUs": {
+    "title": "Kwa Nini Kanz",
+    "award": {
+      "title": "Mshindi wa Tuzo",
+      "description": "Unatambuliwa kwa ubora katika uokaji wa kisanii na kujitolea kwa ubora wa kazi"
+    },
+    "love": {
+      "title": "Imefanywa kwa Upendo",
+      "description": "Kila bidhaa inaundwa kwa makini, kwa kutumia mbinu za jadi zilizopitishwa kwa vizazi"
+    },
+    "community": {
+      "title": "Jamii Kwanza",
+      "description": "Bakery ya familia inayohudumia majirani kwa joto na ukarimu wa kweli"
+    }
+  },
+  "cta": {
+    "title": "Uko Tayari Kuagiza?",
+    "description": "Iwe ni agizo kubwa kwa ofisi yako au msindikizo wa tukio lako maalum, tuko tayari kukusaidia",
+    "placeOrder": "Weka Agizo",
+    "learnStory": "Jifunze Historia Yetu"
+  },
+  "about": {
+    "label": "Historia Yetu",
+    "title": "Historia Yetu",
+    "subtitle": "Mahali ambapo mila inakutana na shauku, na kila mkate unasimulia hadithi ya kujitolea, familia, na upendo wa kazi",
+    "p1": "Ilianzishwa zaidi ya miaka miwili iliyopita, Kanz Bakery ilianza kama operesheni ndogo ya familia yenye dhamira moja rahisi: kuleta joto la mkate wa safi kwa jamii yetu.",
+    "p2": "Kilichoanza katika jiko dogo kimekua kuwa taasisi mpendwa ya jirani, lakini dhamira yetu haijabadilika. Kila asubuhi kabla ya mapambazuko, waokaji wetu wanafika ili kutengeneza bidhaa za siku kwa kutumia mbinu za jadi zilizopitishwa kwa vizazi.",
+    "p3": "Tunaamini mkate ni zaidi ya chakula — ni muunganiko. Mlio wa ukoko mpya, harufu ya mkate wa chachu ukiinuka, laini ya mkate uliofanywa vizuri. Hizi ni kumbukumbu za hisia zinazotukumbusha mila na kila mmoja wetu.",
+    "p4": "Viungo vyetu vinachaguliwa kwa makini. Unga wa ndani uliosaagwa kutoka nafaka za urithi. Siagi kutoka mashamba ya ng'ombe ya karibu. Matunda ya msimu yaliyoiva kikamilifu. Tunachukua njia ya polepole, tukipendelea uchachushaji wa asili.",
+    "p5": "Kwa Kanz, kila bidhaa inaguswa na mikono ya binadamu, inaundwa kwa nia, na inawashwa kwa kiburi. Hii ni kazi ya ustadi, si bidhaa tu.",
+    "values": {
+      "title": "Maadili Yetu",
+      "subtitle": "Kanuni zinazoongoza kila tunachopika",
+      "craftFirst": {
+        "title": "Kazi Kwanza",
+        "description": "Hatuharakishi mchakato kamwe. Unga unainuka kwa ratiba yake yenyewe, nasi tunaheshimu hivyo. Hakuna mkato, hakuna maelewano."
+      },
+      "realIngredients": {
+        "title": "Viungo vya Kweli",
+        "description": "Hakuna kitu cha bandia. Hakuna vihifadhi. Unga tu, maji, chumvi, muda, na upendo — jinsi mkate ulivyopikwa tangu zamani."
+      },
+      "slowAndNatural": {
+        "title": "Polepole na Asili",
+        "description": "Uchachushaji mrefu unakuza ladha na uwezo wa kumeng'enywa. Tunafanya kazi na chachu za asili na kuacha muda ufanye uchawi wake."
+      },
+      "zeroWaste": {
+        "title": "Bila Taka",
+        "description": "Mkate wa jana unakuwa pudding ya mkate au croutons. Unga uliobaki unalisha vianzio vyetu vya chachu. Tunafanya kazi kwa heshima kwa rasilimali zetu na sayari yetu."
+      },
+      "shareTheCraft": {
+        "title": "Shiriki Kazi",
+        "description": "Tunaandaa warsha za kuoka, tunasaidia waokaji wachanga, na tunashiriki maarifa yetu bila malipo. Mkate mzuri ni wa kila mtu."
+      }
+    },
+    "team": {
+      "title": "Kutana na Timu Yetu",
+      "description": "Nyuma ya kila mkate kuna timu ya waokaji wenye shauku, warembo wa mapambo, na wataalamu wa ukarimu ambao wanajivunia kazi yao. Tunaamka mapema, tunafuata ukamilifu, na tunaamini nguvu ya chakula kizuri kuwaleta watu pamoja.",
+      "note": "Pita asubuhi yoyote na utakutana nasi — tuliotiwa unga, tukitabasamu, na tuko tayari kushiriki kilichopikwa."
+    }
+  },
+  "menu": {
+    "title": "Menyu Yetu",
+    "subtitle": "Inatengenezwa kila siku kwa viungo bora na mbinu za jadi",
+    "allItems": "Bidhaa Zote",
+    "noItems": "Hakuna bidhaa katika aina hii.",
+    "soldOut": "Imeisha",
+    "noImage": "Picha haipatikani"
+  },
+  "menuDetail": {
+    "backToMenu": "Rudi Menyu",
+    "loading": "Inapakia maelezo...",
+    "notFound": "Bidhaa haikupatikana",
+    "noImageAvailable": "Picha haipatikani",
+    "description": "Maelezo",
+    "availableForOrders": "Inapatikana kwa maagizo ya wingi na msindikizo. Wasiliana nasi kuweka agizo lako.",
+    "orderThisItem": "Agiza Bidhaa Hii",
+    "soldOut": "Imeisha",
+    "review": "tathmini",
+    "reviews": "tathmini",
+    "customerReviews": "Maoni ya Wateja",
+    "leaveReview": "Acha Maoni",
+    "yourName": "Jina Lako",
+    "namePlaceholder": "Weka jina lako",
+    "rating": "Ukadiriaji",
+    "comment": "Maoni (si lazima)",
+    "commentPlaceholder": "Tuambie unachofikiria...",
+    "submitReview": "Tuma Maoni",
+    "submitting": "Inatuma...",
+    "noReviews": "Hakuna maoni bado. Kuwa wa kwanza kukagua bidhaa hii!",
+    "toast": {
+      "nameRequiredTitle": "Jina linahitajika",
+      "nameRequired": "Tafadhali weka jina lako",
+      "successTitle": "Asante!",
+      "success": "Ukadiriaji wako umewasilishwa",
+      "errorTitle": "Hitilafu",
+      "error": "Imeshindwa kutuma ukadiriaji. Tafadhali jaribu tena."
+    }
+  },
+  "order": {
+    "title": "Weka Agizo",
+    "subtitle": "Maagizo ya wingi kwa ofisi yako au msindikizo wa tukio lako maalum",
+    "bulk": "Agizo Kubwa",
+    "catering": "Ombi la Msindikizo",
+    "bulkDescription": "Agiza bidhaa nyingi kwa timu yako, tukio la ofisi, au mkusanyiko",
+    "cateringDescription": "Msindikizo maalum kwa harusi, matukio ya shirika, na sherehe",
+    "selectItems": "Chagua Bidhaa",
+    "yourOrder": "Agizo Lako",
+    "noItemsAdded": "Hakuna bidhaa zilizoongezwa bado",
+    "each": "kila moja",
+    "total": "Jumla",
+    "nameLabel": "Jina *",
+    "emailLabel": "Barua Pepe *",
+    "phoneLabel": "Simu *",
+    "eventDateLabel": "Tarehe ya Tukio *",
+    "guestCountLabel": "Idadi ya Wageni",
+    "notesLabel": "Maombi Maalum (si lazima)",
+    "notesPlaceholder": "Vikwazo vya chakula, maelekezo ya utoaji, n.k.",
+    "submitOrder": "Tuma Agizo",
+    "submitting": "Inatuma...",
+    "successTitle": "Agizo Limetumwa!",
+    "successOrderId": "Agizo lako #{{id}} limepokelewa.",
+    "successNote": "Tutawasiliana nawe hivi karibuni ili kuthibitisha maelezo na kukamilisha agizo lako.",
+    "backToMenu": "Rudi Menyu",
+    "toast": {
+      "emptyTitle": "Mkoba uko tupu",
+      "emptyDescription": "Tafadhali ongeza bidhaa kwenye agizo lako",
+      "successTitle": "Agizo limetumwa!",
+      "successDescription": "Tutawasiliana nawe hivi karibuni ili kuthibitisha",
+      "errorTitle": "Hitilafu",
+      "errorDescription": "Imeshindwa kutuma agizo. Tafadhali jaribu tena."
+    },
+    "validation": {
+      "nameRequired": "Jina linahitajika",
+      "emailRequired": "Barua pepe sahihi inahitajika",
+      "phoneRequired": "Simu inahitajika",
+      "dateRequired": "Tarehe ya tukio inahitajika",
+      "guestCountMin": "Idadi ya wageni lazima iwe angalau 1"
+    }
+  },
+  "findUs": {
+    "label": "Tembelea",
+    "title": "Pata Kanz Bakery",
+    "subtitle": "Matawi matatu Nairobi, kila moja na upendo na ubora huo huo — karibu nawe zaidi.",
+    "getDirections": "Pata Mwelekeo",
+    "otherLocations": "Matawi mengine",
+    "allBranches": "Matawi Yote kwa Muhtasari",
+    "hours": "Masaa",
+    "branches": {
+      "westlands": {
+        "highlight": "Tawi letu kuu — viti vingi zaidi, kaunta kamili ya keki, na chakula maalum cha wikendi asubuhi."
+      },
+      "karen": {
+        "highlight": "Imezungukwa na bustani — tawi letu tulivu zaidi, kamili kwa asubuhi ya polepole na kitabu kizuri."
+      },
+      "cbd": {
+        "highlight": "Kwa msafiri wa asubuhi — chukua keki ndogo na kahawa kabla ya siku kuanza."
+      }
+    }
+  },
+  "footer": {
+    "tagline": "Maandazi, mikate, na keki zilizoundwa kwa upendo na mila. Kila tone la ladha linasimuliana hadithi.",
+    "quickLinks": "Viungo vya Haraka",
+    "contact": "Mawasiliano",
+    "aboutUs": "Kuhusu Sisi",
+    "orderNow": "Agiza Sasa",
+    "weekdayHours": "Jumatatu - Jumamosi: 7asubuhi - 7jioni",
+    "weekendHours": "Jumapili: 8asubuhi - 5jioni",
+    "copyright": "Imepikwa safi kila siku kwa upendo."
+  },
+  "notFound": {
+    "title": "Ukurasa Haupatikani",
+    "message": "Inaonekana ukurasa huu ulipikwa kidogo muda mrefu sana na kuporomoka.",
+    "backHome": "Rudi Nyumbani"
+  }
+}

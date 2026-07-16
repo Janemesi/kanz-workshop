@@ -1,0 +1,206 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "menu": "Menu",
+    "findUs": "Find Us",
+    "login": "Log in",
+    "logout": "Log out",
+    "orderNow": "Order Now"
+  },
+  "hero": {
+    "title1": "Baked Fresh,",
+    "title2": "With Love",
+    "description": "Artisan breads, handcrafted pastries, and celebration cakes made from the finest ingredients. Every morning brings a new batch of warmth and flavor.",
+    "browseMenu": "Browse Menu",
+    "placeOrder": "Place an Order",
+    "yearsOfExcellence": "Years of Excellence",
+    "imageAlt": "Fresh artisan bread"
+  },
+  "stats": {
+    "menuItems": "Menu Items",
+    "categories": "Categories",
+    "averageRating": "Average Rating",
+    "happyReviews": "Happy Reviews"
+  },
+  "featured": {
+    "title": "Customer Favorites",
+    "subtitle": "Our most loved creations, crafted daily with passion and premium ingredients",
+    "noItems": "No featured items available at the moment.",
+    "viewFullMenu": "View Full Menu"
+  },
+  "whyUs": {
+    "title": "Why Choose Kanz",
+    "award": {
+      "title": "Award-Winning",
+      "description": "Recognized for excellence in artisan baking and commitment to quality craftsmanship"
+    },
+    "love": {
+      "title": "Made with Love",
+      "description": "Every item is handcrafted with care, using traditional techniques passed down through generations"
+    },
+    "community": {
+      "title": "Community First",
+      "description": "A family-rooted bakery serving our neighbors with warmth and genuine hospitality"
+    }
+  },
+  "cta": {
+    "title": "Ready to Order?",
+    "description": "Whether it's a bulk order for your office or catering for your special event, we've got you covered",
+    "placeOrder": "Place an Order",
+    "learnStory": "Learn Our Story"
+  },
+  "about": {
+    "label": "Our Story",
+    "title": "Our Story",
+    "subtitle": "Where tradition meets passion, and every loaf tells a story of dedication, family, and love for the craft",
+    "p1": "Founded over two decades ago, Kanz Bakery began as a small family operation with a simple mission: bring the warmth of fresh-baked bread to our community.",
+    "p2": "What started in a modest kitchen has grown into a beloved neighborhood institution, but our commitment remains unchanged. Every morning before dawn, our bakers arrive to craft the day's offerings using time-honored techniques passed down through generations.",
+    "p3": "We believe bread is more than sustenance—it's connection. The crackle of a fresh crust, the aroma of sourdough rising, the soft give of a perfectly proofed pastry. These are the sensory memories that bind us to tradition and to each other.",
+    "p4": "Our ingredients are sourced with care. Local flour milled from heritage grains. Butter from nearby dairy farms. Seasonal fruits at their peak ripeness. We take the slow road, favoring natural fermentation and patient rising over shortcuts and additives.",
+    "p5": "At Kanz, every item is touched by human hands, shaped with intention, and baked with pride. This is craft, not commodity.",
+    "values": {
+      "title": "Our Values",
+      "subtitle": "The principles that guide everything we bake",
+      "craftFirst": {
+        "title": "Craft First",
+        "description": "We never rush the process. Dough rises on its own schedule, and we respect that. No shortcuts, no compromises."
+      },
+      "realIngredients": {
+        "title": "Real Ingredients",
+        "description": "Nothing artificial. No preservatives. Just flour, water, salt, time, and love—the way bread has always been made."
+      },
+      "slowAndNatural": {
+        "title": "Slow and Natural",
+        "description": "Long fermentation develops flavor and digestibility. We work with natural leavens and let time do its magic."
+      },
+      "zeroWaste": {
+        "title": "Zero Waste",
+        "description": "Day-old bread becomes bread pudding or croutons. Excess dough feeds our sourdough starters. We operate with respect for our resources and our planet."
+      },
+      "shareTheCraft": {
+        "title": "Share the Craft",
+        "description": "We host baking workshops, mentor young bakers, and share our knowledge freely. Great bread belongs to everyone, and we believe in passing the torch."
+      }
+    },
+    "team": {
+      "title": "Meet Our Team",
+      "description": "Behind every loaf is a team of passionate bakers, decorators, and hospitality professionals who take pride in their craft. We're early risers, perfectionists, and believers in the power of good food to bring people together.",
+      "note": "Stop by any morning and you'll find us—flour-dusted, smiling, and ready to share what we've made."
+    }
+  },
+  "menu": {
+    "title": "Our Menu",
+    "subtitle": "Handcrafted daily with premium ingredients and traditional techniques",
+    "allItems": "All Items",
+    "noItems": "No items found in this category.",
+    "soldOut": "Sold Out",
+    "noImage": "No image"
+  },
+  "menuDetail": {
+    "backToMenu": "Back to Menu",
+    "loading": "Loading item details...",
+    "notFound": "Item not found",
+    "noImageAvailable": "No image available",
+    "description": "Description",
+    "availableForOrders": "Available for bulk orders and catering. Contact us to place your order.",
+    "orderThisItem": "Order This Item",
+    "soldOut": "Sold Out",
+    "review": "review",
+    "reviews": "reviews",
+    "customerReviews": "Customer Reviews",
+    "leaveReview": "Leave a Review",
+    "yourName": "Your Name",
+    "namePlaceholder": "Enter your name",
+    "rating": "Rating",
+    "comment": "Comment (optional)",
+    "commentPlaceholder": "Tell us what you think...",
+    "submitReview": "Submit Review",
+    "submitting": "Submitting...",
+    "noReviews": "No reviews yet. Be the first to review this item!",
+    "toast": {
+      "nameRequiredTitle": "Name required",
+      "nameRequired": "Please enter your name",
+      "successTitle": "Thank you!",
+      "success": "Your rating has been submitted",
+      "errorTitle": "Error",
+      "error": "Failed to submit rating. Please try again."
+    }
+  },
+  "order": {
+    "title": "Place an Order",
+    "subtitle": "Bulk orders for your office or catering for your special event",
+    "bulk": "Bulk Order",
+    "catering": "Catering Request",
+    "bulkDescription": "Order multiple items for your team, office event, or gathering",
+    "cateringDescription": "Custom catering for weddings, corporate events, and celebrations",
+    "selectItems": "Select Items",
+    "yourOrder": "Your Order",
+    "noItemsAdded": "No items added yet",
+    "each": "each",
+    "total": "Total",
+    "nameLabel": "Name *",
+    "emailLabel": "Email *",
+    "phoneLabel": "Phone *",
+    "eventDateLabel": "Event Date *",
+    "guestCountLabel": "Guest Count",
+    "notesLabel": "Special Requests (optional)",
+    "notesPlaceholder": "Dietary restrictions, delivery instructions, etc.",
+    "submitOrder": "Submit Order",
+    "submitting": "Submitting...",
+    "successTitle": "Order Submitted!",
+    "successOrderId": "Your order #{{id}} has been received.",
+    "successNote": "We'll contact you shortly to confirm the details and finalize your order.",
+    "backToMenu": "Back to Menu",
+    "toast": {
+      "emptyTitle": "Cart is empty",
+      "emptyDescription": "Please add items to your order",
+      "successTitle": "Order submitted!",
+      "successDescription": "We will contact you shortly to confirm",
+      "errorTitle": "Error",
+      "errorDescription": "Failed to submit order. Please try again."
+    },
+    "validation": {
+      "nameRequired": "Name is required",
+      "emailRequired": "Valid email is required",
+      "phoneRequired": "Phone is required",
+      "dateRequired": "Event date is required",
+      "guestCountMin": "Guest count must be at least 1"
+    }
+  },
+  "findUs": {
+    "label": "Visit Us",
+    "title": "Find a Kanz Bakery",
+    "subtitle": "Three locations across Nairobi, each with the same love and craft — just a little closer to you.",
+    "getDirections": "Get Directions",
+    "otherLocations": "Other locations",
+    "allBranches": "All Branches at a Glance",
+    "hours": "Hours",
+    "branches": {
+      "westlands": {
+        "highlight": "Our flagship location — largest seating, full cake counter, and weekend brunch specials."
+      },
+      "karen": {
+        "highlight": "Nestled in a garden setting — our quietest branch, perfect for a slow morning with a good book."
+      },
+      "cbd": {
+        "highlight": "For the morning commuter — grab a croissant and coffee before the day begins."
+      }
+    }
+  },
+  "footer": {
+    "tagline": "Handcrafted pastries, breads, and cakes made with love and tradition. Every bite tells a story.",
+    "quickLinks": "Quick Links",
+    "contact": "Contact",
+    "aboutUs": "About Us",
+    "orderNow": "Order Now",
+    "weekdayHours": "Monday - Saturday: 7am - 7pm",
+    "weekendHours": "Sunday: 8am - 5pm",
+    "copyright": "Baked fresh daily with care."
+  },
+  "notFound": {
+    "title": "Page Not Found",
+    "message": "Looks like this page got baked a bit too long and crumbled away.",
+    "backHome": "Back to Home"
+  }
+}
